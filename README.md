@@ -1,7 +1,7 @@
 # Appscape
 
 A 2D pixel-art puzzle-platformer built in Unity, made for a university mobile
-applications course as a four-person team project (2023–2024).
+applications course as a three-person team project (2023–2024).
 
 Run, jump, and push objects through six hand-built levels. Each level gates
 its exit behind a set of collectible keys, with checkpoints that save full
